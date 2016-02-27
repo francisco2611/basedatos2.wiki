@@ -13,6 +13,6 @@ los disparadores de tipo dml solo se aplican a las operaciones siguientes:
 el select jamas aparece en los dml.
 
 
+los disparadores pueden ser de tipo beffore o after.
 
-
- 
+los tipo beffore son generalmente para validar y los after son generalmente para automatizar 
